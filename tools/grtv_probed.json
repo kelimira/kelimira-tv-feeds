@@ -656,8 +656,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://183.giatvcdn.com/ssh101/ssh101/eurotvlive/playlist.m3u8",
-  "status": "dead",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "PONTOS TV",
@@ -1512,18 +1512,6 @@
   "ok": true
  },
  {
-  "name": "JACKSON PALACE TV",
-  "tvgId": "",
-  "logo": "https://i.imgur.com/a3xSkJX.png",
-  "group": "ΜΟΥΣΙΚΗ",
-  "country": "",
-  "language": "",
-  "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
-  "url": "https://rtmp.streams.ovh:8081/jacksonmusictv/index.m3u8",
-  "status": "dead",
-  "ok": false
- },
- {
   "name": "ONAR TV",
   "tvgId": "",
   "logo": "https://i.imgur.com/1LOGZCn.png",
@@ -1608,7 +1596,7 @@
   "ok": true
  },
  {
-  "name": "MAD WORLD (ΔΕΝ ΛΕΙΤΟΥΡΓΕΙ ΣΤΗΝ ΕΛΛΑΔΑ)",
+  "name": "MAD WORLD",
   "tvgId": "",
   "logo": "https://i.imgur.com/zoS5RWU.png",
   "group": "ΜΟΥΣΙΚΗ",
@@ -1640,8 +1628,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "http://65.108.62.57:8080/live2/greekmusic.m3u8",
-  "status": "dead",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "PLAY TV",
@@ -1728,7 +1716,7 @@
   "ok": true
  },
  {
-  "name": "DIGITAL TV (ΔΟΚΙΜΑΣΤΙΚΗ ΛΕΙΤΟΥΡΓΙΑ)",
+  "name": "DIGITAL TV",
   "tvgId": "",
   "logo": "https://i.imgur.com/ASEona5.png",
   "group": "ΜΟΥΣΙΚΗ",
@@ -1772,8 +1760,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews3/default/index.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "dead",
+  "ok": false
  },
  {
   "name": "EΡΤ NEWS NOHMATIKH BUP",
@@ -1928,8 +1916,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.m3u8",
-  "status": "dead",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "CARTOON CLASSICS",
@@ -2204,6 +2192,30 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8",
+  "status": "ok",
+  "ok": true
+ },
+ {
+  "name": "VILLAGE WORLD",
+  "tvgId": "",
+  "logo": "https://i.imgur.com/WftpxK2.png",
+  "group": "ΤΑΙΝΙΕΣ ΣΕΙΡΕΣ",
+  "country": "",
+  "language": "",
+  "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
+  "url": "https://ellastvmax.gotdns.com/freetv/village-world/index.m3u8",
+  "status": "ok",
+  "ok": true
+ },
+ {
+  "name": "ELLAS WORLD",
+  "tvgId": "",
+  "logo": "https://i.imgur.com/3Gy3JyZ.png",
+  "group": "WEB TV",
+  "country": "",
+  "language": "",
+  "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
+  "url": "https://ellastvmax.ath.cx/freetv/promo/index.m3u8",
   "status": "ok",
   "ok": true
  },
@@ -2600,8 +2612,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://s1.cystream.net/live/faros1/playlist.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "blocked",
+  "ok": false
  },
  {
   "name": "FAROS TV2 CY",
@@ -2612,8 +2624,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://s1.cystream.net/live/faros2/playlist.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "blocked",
+  "ok": false
  },
  {
   "name": "DESTINATION GREECE",
@@ -2710,18 +2722,6 @@
   "url": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/streams/pakoe.m3u8",
   "status": "ok",
   "ok": true
- },
- {
-  "name": "DIAMOND CHANNEL",
-  "tvgId": "",
-  "logo": "https://i.imgur.com/BmwbYWg.png",
-  "group": "WEB TV",
-  "country": "",
-  "language": "",
-  "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
-  "url": "https://mcv2.streams.gr/stream/diamondchannel/index.m3u8",
-  "status": "blocked",
-  "ok": false
  },
  {
   "name": "GAMING LAB",
