@@ -120,39 +120,15 @@
   "ok": true
  },
  {
-  "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Entertainment\",ANT1 Satellite",
-  "tvgId": "ANT1Satellite.gr@SD",
-  "logo": "https://i.imgur.com/ayJ2ABV.png",
-  "group": "Entertainment",
-  "country": "",
-  "language": "",
-  "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
-  "url": "http://194.156.236.36/stream/13/index.m3u8",
-  "status": "dead",
-  "ok": false
- },
- {
-  "name": "ART (Greece) (1080p)",
+  "name": "ART (Greece) (480p)",
   "tvgId": "ART.gr@SD",
   "logo": "https://i.imgur.com/mNeLu04.png",
   "group": "Culture",
   "country": "",
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
-  "url": "https://rumble.com/live-hls-dvr/78ixwi/playlist.m3u8",
+  "url": "https://rumble.com/live-hls-dvr/blZcqyKxIWU/playlist.m3u8",
   "status": "dead",
-  "ok": false
- },
- {
-  "name": "ART TV",
-  "tvgId": "ARTTV.gr@SD",
-  "logo": "https://i.imgur.com/8uS0sib.png",
-  "group": "General",
-  "country": "",
-  "language": "",
-  "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
-  "url": "https://rtmp.win:3696/live/arttvgrlive.m3u8",
-  "status": "error",
   "ok": false
  },
  {
@@ -300,18 +276,6 @@
   "ok": true
  },
  {
-  "name": "Dion TV (1080p)",
-  "tvgId": "DionTV.gr@SD",
-  "logo": "https://i.imgur.com/13MverN.png",
-  "group": "General",
-  "country": "",
-  "language": "",
-  "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
-  "url": "https://rtmp.win:3650/live/diontvlive.m3u8",
-  "status": "error",
-  "ok": false
- },
- {
   "name": "EbS (1080p)",
   "tvgId": "EbS.be@SD",
   "logo": "https://i.imgur.com/DIIRPNN.png",
@@ -356,8 +320,8 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "blocked",
+  "ok": false
  },
  {
   "name": "Ellinikos FM (720p)",
@@ -408,16 +372,16 @@
   "ok": false
  },
  {
-  "name": "ERT3 (1080p)",
-  "tvgId": "ERT3.gr@SD",
-  "logo": "https://i.imgur.com/f2l9bDR.png",
-  "group": "Entertainment",
+  "name": "Epsilon TV (1080p)",
+  "tvgId": "EpsilonTV.gr@SD",
+  "logo": "https://i.imgur.com/ZiiPNf6.png",
+  "group": "General",
   "country": "",
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
-  "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT3/default/index.m3u8",
-  "status": "error",
-  "ok": false
+  "url": "https://neon.streams.gr:8081/epsilontv/index.m3u8",
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "ERT Cosmos (1080p)",
@@ -439,8 +403,20 @@
   "country": "",
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
-  "url": "https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTCosmos_Cyprus/default/index.m3u8",
-  "status": "dead",
+  "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.mpd",
+  "status": "error",
+  "ok": false
+ },
+ {
+  "name": "ERT Kids (1080p) [Geo-blocked]",
+  "tvgId": "ERTKids.gr@HD",
+  "logo": "https://i.imgur.com/XkSR66q.png",
+  "group": "Animation;Kids",
+  "country": "",
+  "language": "",
+  "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
+  "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.mpd",
+  "status": "error",
   "ok": false
  },
  {
@@ -456,16 +432,16 @@
   "ok": true
  },
  {
-  "name": "Euro TV (Greece) (432p)",
+  "name": "Euro TV (Greece) (480p)",
   "tvgId": "EuroTV.gr@SD",
   "logo": "https://www.eurotv.gr/wp-content/uploads/2018/03/ima-euro-channel-190-x-400.png",
   "group": "News",
   "country": "",
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
-  "url": "https://lbgo.bozztv.com/ssh101/ssh101/eurotvlive/playlist.m3u8",
-  "status": "error",
-  "ok": false
+  "url": "https://183.giatvcdn.com/ssh101/ssh101/eurotvlive/playlist.m3u8",
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "Euronews Greek (720p)",
@@ -500,8 +476,8 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://s1.cystream.net/live/faros2/playlist.m3u8",
-  "status": "blocked",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "Gnomi TV (1080p)",
@@ -560,6 +536,18 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "http://live.streams.ovh:1935/hightv/hightv/playlist.m3u8",
+  "status": "ok",
+  "ok": true
+ },
+ {
+  "name": "Hlektra TV (1080p)",
+  "tvgId": "HlektraTV.gr@SD",
+  "logo": "https://i.imgur.com/sbgWQEo.jpg",
+  "group": "General",
+  "country": "",
+  "language": "",
+  "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
+  "url": "https://183.giatvcdn.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8",
   "status": "ok",
   "ok": true
  },
@@ -624,6 +612,18 @@
   "ok": true
  },
  {
+  "name": "Mega News (720p)",
+  "tvgId": "MegaNews.gr@HD",
+  "logo": "https://i.imgur.com/Z3k7iA0.png",
+  "group": "News",
+  "country": "",
+  "language": "",
+  "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
+  "url": "https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8",
+  "status": "ok",
+  "ok": true
+ },
+ {
   "name": "Mesogeios TV (720p)",
   "tvgId": "MesogeiosTV.gr@SD",
   "logo": "https://i.imgur.com/KX5olay.png",
@@ -684,18 +684,6 @@
   "ok": true
  },
  {
-  "name": "Netmax TV (720p)",
-  "tvgId": "NetmaxTV.gr@SD",
-  "logo": "https://i.imgur.com/dLvRD4k.png",
-  "group": "Entertainment",
-  "country": "",
-  "language": "",
-  "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
-  "url": "https://es1.crystalweb.net:1936/netmaxtv/netmaxtv/playlist.m3u8",
-  "status": "dead",
-  "ok": false
- },
- {
   "name": "Notioi TV (1080p)",
   "tvgId": "NotioiTV.gr@SD",
   "logo": "https://i.imgur.com/Nq00n8h.png",
@@ -740,6 +728,18 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://onechannel.siliconweb.com/one/stream/chunks.m3u8",
+  "status": "ok",
+  "ok": true
+ },
+ {
+  "name": "Open TV HD (720p)",
+  "tvgId": "OpenTV.gr@HD",
+  "logo": "https://upload.wikimedia.org/wikipedia/el/thumb/e/e5/Open_TV_logo.png/960px-Open_TV_logo.png",
+  "group": "General",
+  "country": "",
+  "language": "",
+  "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
+  "url": "https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8",
   "status": "ok",
   "ok": true
  },
@@ -910,18 +910,6 @@
   "url": "https://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8",
   "status": "ok",
   "ok": true
- },
- {
-  "name": "Start TV (480p)",
-  "tvgId": "StartTV.gr@SD",
-  "logo": "https://i.ibb.co/4PrPG5j/Start-TV-Corfu-Radio-100-1-www-startmedia-gr-1.jpg",
-  "group": "News",
-  "country": "",
-  "language": "",
-  "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
-  "url": "https://live.cast-control.eu/StartMedia/StartMedia/playlist.m3u8",
-  "status": "dead",
-  "ok": false
  },
  {
   "name": "Syros TV1 (720p)",
