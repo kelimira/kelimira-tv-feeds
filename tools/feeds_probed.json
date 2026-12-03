@@ -120,18 +120,6 @@
   "ok": true
  },
  {
-  "name": "ART (Greece) (480p)",
-  "tvgId": "ART.gr@SD",
-  "logo": "https://i.imgur.com/mNeLu04.png",
-  "group": "Culture",
-  "country": "",
-  "language": "",
-  "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
-  "url": "https://rumble.com/live-hls-dvr/blZcqyKxIWU/playlist.m3u8",
-  "status": "dead",
-  "ok": false
- },
- {
   "name": "Astra TV (1080p)",
   "tvgId": "AstraTV.gr@SD",
   "logo": "https://i.imgur.com/oYRPfZm.png",
@@ -276,6 +264,18 @@
   "ok": true
  },
  {
+  "name": "Disney Channel EMEA (576p)",
+  "tvgId": "DisneyChannelEMEA.uk@SD",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+  "group": "Kids",
+  "country": "",
+  "language": "",
+  "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
+  "url": "http://5.57.74.130/Disney/index.m3u8",
+  "status": "ok",
+  "ok": true
+ },
+ {
   "name": "EbS (1080p)",
   "tvgId": "EbS.be@SD",
   "logo": "https://i.imgur.com/DIIRPNN.png",
@@ -320,8 +320,8 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8",
-  "status": "blocked",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "Ellinikos FM (720p)",
