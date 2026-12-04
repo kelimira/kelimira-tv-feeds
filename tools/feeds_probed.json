@@ -72,6 +72,18 @@
   "ok": true
  },
  {
+  "name": "Alfa Dramas (720p)",
+  "tvgId": "AlfaDramas.gr@SD",
+  "logo": "https://i.imgur.com/wnVEvRM.png",
+  "group": "Movies",
+  "country": "",
+  "language": "",
+  "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
+  "url": "https://av.hellasnet.tv/rst/alf/index.m3u8",
+  "status": "ok",
+  "ok": true
+ },
+ {
   "name": "Alfa Sport (1080p) [Not 24/7]",
   "tvgId": "AlfaSport.cy@SD",
   "logo": "https://i.imgur.com/vhMPYIW.png",
@@ -224,6 +236,18 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://gra1.crystalweb.net:1936/channel8/channel8/playlist.m3u8",
+  "status": "ok",
+  "ok": true
+ },
+ {
+  "name": "Choice (1080p)",
+  "tvgId": "Choice.gr@SD",
+  "logo": "https://i.imgur.com/m7gb941.png",
+  "group": "Undefined",
+  "country": "",
+  "language": "",
+  "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
+  "url": "https://eu1.streams.gr:8081/choicetv/index.m3u8",
   "status": "ok",
   "ok": true
  },
@@ -476,8 +500,8 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://s1.cystream.net/live/faros2/playlist.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "blocked",
+  "ok": false
  },
  {
   "name": "Gnomi TV (1080p)",
@@ -780,6 +804,30 @@
   "ok": true
  },
  {
+  "name": "Pronews TV (720p)",
+  "tvgId": "PronewsTV.gr@SD",
+  "logo": "https://i.ibb.co/zGQpM3Y/download-7.png",
+  "group": "News",
+  "country": "",
+  "language": "",
+  "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
+  "url": "https://pro.free.hr:3887/live/pronewslive.m3u8",
+  "status": "dead",
+  "ok": false
+ },
+ {
+  "name": "Real Music TV (720p)",
+  "tvgId": "RealMusicTV.gr@SD",
+  "logo": "https://i.ibb.co/0t1KZR0/331060270-1228498987772287-4242923007504860527-n.jpg",
+  "group": "Music",
+  "country": "",
+  "language": "",
+  "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
+  "url": "https://webtv.topwebhost.gr:3302/stream/play.m3u8",
+  "status": "ok",
+  "ok": true
+ },
+ {
   "name": "Reload Play (720p)",
   "tvgId": "ReloadPlay.gr@SD",
   "logo": "https://i.imgur.com/TZUsA2W.jpg",
@@ -992,6 +1040,18 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "http://live.streams.ovh:1935/tvcreta/tvcreta/playlist.m3u8",
+  "status": "ok",
+  "ok": true
+ },
+ {
+  "name": "TV Rodopi (1080p)",
+  "tvgId": "TVRodopi.gr@SD",
+  "logo": "https://i.imgur.com/1u9a6G7.png",
+  "group": "Undefined",
+  "country": "",
+  "language": "",
+  "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
+  "url": "https://fr.crystalweb.net:1936/tvrodopi/tvrodopi/playlist.m3u8",
   "status": "ok",
   "ok": true
  },
