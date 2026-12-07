@@ -224,8 +224,8 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://eu1.streams.gr:8081/centertv/index.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "dead",
+  "ok": false
  },
  {
   "name": "Channel 8 (Greece) (1080p)",
@@ -428,7 +428,7 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.mpd",
-  "status": "dead",
+  "status": "error",
   "ok": false
  },
  {
@@ -500,7 +500,7 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://s1.cystream.net/live/faros2/playlist.m3u8",
-  "status": "blocked",
+  "status": "dead",
   "ok": false
  },
  {
@@ -758,7 +758,7 @@
  {
   "name": "Open TV HD (720p)",
   "tvgId": "OpenTV.gr@HD",
-  "logo": "https://upload.wikimedia.org/wikipedia/el/thumb/e/e5/Open_TV_logo.png/960px-Open_TV_logo.png",
+  "logo": "https://opentv-static.siliconweb.com/images/Mac-512pt.png",
   "group": "General",
   "country": "",
   "language": "",
