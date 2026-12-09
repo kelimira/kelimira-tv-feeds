@@ -248,8 +248,8 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://eu1.streams.gr:8081/choicetv/index.m3u8",
-  "status": "error",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "City Channel (720p) [Not 24/7]",
@@ -344,8 +344,8 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "blocked",
+  "ok": false
  },
  {
   "name": "Ellinikos FM (720p)",
@@ -458,7 +458,7 @@
  {
   "name": "Euro TV (Greece) (480p)",
   "tvgId": "EuroTV.gr@SD",
-  "logo": "https://www.eurotv.gr/wp-content/uploads/2018/03/ima-euro-channel-190-x-400.png",
+  "logo": "https://www.eurotv.gr/assets/logo-dark-96.webp",
   "group": "News",
   "country": "",
   "language": "",
@@ -500,8 +500,8 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://s1.cystream.net/live/faros2/playlist.m3u8",
-  "status": "blocked",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "Gnomi TV (1080p)",
@@ -590,7 +590,7 @@
  {
   "name": "Kontra Channel (1080p)",
   "tvgId": "KontraChannel.gr@SD",
-  "logo": "https://kontrachannel.gr/images/kontrachannel24.png",
+  "logo": "https://kontrachannel.gr/wp-content/uploads/2026/09/kontrachannel24.png",
   "group": "General",
   "country": "",
   "language": "",
@@ -668,8 +668,8 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://rtmp.streams.ovh:8081/mtv/index.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "dead",
+  "ok": false
  },
  {
   "name": "Montreal Greek TV (480p)",
