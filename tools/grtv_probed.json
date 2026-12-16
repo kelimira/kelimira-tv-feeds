@@ -884,8 +884,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://183.giatvcdn.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "dead",
+  "ok": false
  },
  {
   "name": "LYCHNOS",
@@ -1196,8 +1196,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://gra1.crystalweb.net:1936/tvkosmos/tvkosmos/playlist.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "dead",
+  "ok": false
  },
  {
   "name": "SYROS TV1",
@@ -1388,6 +1388,18 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "http://cdn.onestreaming.com/klikfmcy/klikfmcyprus/playlist.m3u8",
+  "status": "ok",
+  "ok": true
+ },
+ {
+  "name": "MUSIC HITS TV",
+  "tvgId": "",
+  "logo": "https://i.imgur.com/k2na22s.png",
+  "group": "ΜΟΥΣΙΚΗ",
+  "country": "",
+  "language": "",
+  "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
+  "url": "https://musichitstvlive.starwebradiogr.workers.dev/live.m3u8",
   "status": "ok",
   "ok": true
  },
@@ -2012,8 +2024,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://live.cast-control.eu/ekpdipso/ekpdipso/chunklist_w1039152407.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "dead",
+  "ok": false
  },
  {
   "name": "ΦΩΣ TV",
@@ -2049,18 +2061,6 @@
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://mcdn.antennaplus.gr/live/media0/Comedy/HLS/Comedy.m3u8",
   "status": "blocked",
-  "ok": false
- },
- {
-  "name": "NET TV TORONTO HD",
-  "tvgId": "",
-  "logo": "https://i.imgur.com/Lzkw32k.png",
-  "group": "ΤΑΙΝΙΕΣ ΣΕΙΡΕΣ",
-  "country": "",
-  "language": "",
-  "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
-  "url": "https://eu1.streams.gr:8081/netvtoronto/index.m3u8",
-  "status": "dead",
   "ok": false
  },
  {
@@ -2672,8 +2672,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://183.giatvcdn.com/ssh101/ssh101/greece24/playlist.m3u8",
-  "status": "dead",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "CHANNEL 8",
@@ -2792,7 +2792,7 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/streams/gaminglabtv.m3u8",
-  "status": "error",
-  "ok": false
+  "status": "ok",
+  "ok": true
  }
 ]
