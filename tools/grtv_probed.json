@@ -632,8 +632,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://verginanews.gr:8443/hls_live/stream1.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "dead",
+  "ok": false
  },
  {
   "name": "DION TV",
@@ -884,8 +884,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://183.giatvcdn.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8",
-  "status": "dead",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "LYCHNOS",
@@ -1196,8 +1196,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://gra1.crystalweb.net:1936/tvkosmos/tvkosmos/playlist.m3u8",
-  "status": "dead",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "SYROS TV1",
@@ -2028,7 +2028,7 @@
   "ok": false
  },
  {
-  "name": "ΦΩΣ TV",
+  "name": "ΦΩΣ ΙΛΑΡΟΝ TV",
   "tvgId": "",
   "logo": "https://i.imgur.com/vFC5dpz.png",
   "group": "ΕΚΚΛΗΣΙΑΣΤΙΚΑ",
@@ -2208,18 +2208,6 @@
   "ok": true
  },
  {
-  "name": "ELLAS WORLD",
-  "tvgId": "",
-  "logo": "https://i.imgur.com/3Gy3JyZ.png",
-  "group": "WEB TV",
-  "country": "",
-  "language": "",
-  "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
-  "url": "https://ellastvmax.ath.cx/freetv/promo/index.m3u8",
-  "status": "ok",
-  "ok": true
- },
- {
   "name": "EGNATIA TV",
   "tvgId": "",
   "logo": "https://i.imgur.com/2mu9TEe.png",
@@ -2276,8 +2264,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://gra1.crystalweb.net:1936/tvdelta/tvdelta/playlist.m3u8",
-  "status": "dead",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "DTP TV ΠΥΛΙΑΣ",
