@@ -1555,7 +1555,7 @@
   "country": "",
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
-  "url": "https://rumble.com/live-hls-dvr/p2vN_Lc5g3A/playlist.m3u8",
+  "url": "https://rumble.com/live-hls-dvr/zjU2eXk7Zhg/playlist.m3u8",
   "status": "ok",
   "ok": true
  },
@@ -1712,8 +1712,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://rtmp.win:3603/live/ellinikosfmlive.m3u8",
-  "status": "dead",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "MULTICAST TV",
@@ -1916,8 +1916,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "http://65.108.62.57:8080/live4/kidshd.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "dead",
+  "ok": false
  },
  {
   "name": "ΕΡΤ KIDS TV",
@@ -2503,9 +2503,9 @@
   "country": "",
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
-  "url": "https://alpha.streamhub.gr/tv/hls/MWAF31fK8gUQ74QsNYoZI1Ld9NPtyrzm/playlist.m3u8?prefer=live",
-  "status": "dead",
-  "ok": false
+  "url": "https://alpha.streamhub.gr/tv/hls/hj8poeDr1MBtKpuMznlDgfEMfObrGSld/playlist.m3u8",
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "GRD CHANNEL",
