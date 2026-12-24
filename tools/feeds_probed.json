@@ -324,7 +324,7 @@
   "ok": true
  },
  {
-  "name": "Ecclesia TV (Greece) (1080p)",
+  "name": "Ecclesia TV (1080p)",
   "tvgId": "EcclesiaTV.gr@SD",
   "logo": "https://i.imgur.com/QQSSMZx.png",
   "group": "Undefined",
@@ -500,8 +500,8 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://s1.cystream.net/live/faros2/playlist.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "blocked",
+  "ok": false
  },
  {
   "name": "Gnomi TV (1080p)",
@@ -608,8 +608,8 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://eu1.streams.gr:8081/kostv/index.m3u8",
-  "status": "dead",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "Kriti TV (1080p)",
@@ -1076,8 +1076,8 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://verginanews.gr:8443/hls_live/stream1.m3u8",
-  "status": "dead",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "Vouli TV (1080p) [Not 24/7]",
