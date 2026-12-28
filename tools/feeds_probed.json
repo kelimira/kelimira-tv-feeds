@@ -204,18 +204,6 @@
   "ok": true
  },
  {
-  "name": "Cartoonito MENA (720p)",
-  "tvgId": "CartoonitoMENA.uk@SD",
-  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
-  "group": "Animation;Kids",
-  "country": "",
-  "language": "",
-  "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
-  "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8",
-  "status": "ok",
-  "ok": true
- },
- {
   "name": "Center TV (1080p)",
   "tvgId": "CenterTV.gr@SD",
   "logo": "https://i.imgur.com/52JW71Q.png",
@@ -248,8 +236,8 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://eu1.streams.gr:8081/choicetv/index.m3u8",
-  "status": "error",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "City Channel (720p) [Not 24/7]",
@@ -500,8 +488,8 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://s1.cystream.net/live/faros2/playlist.m3u8",
-  "status": "blocked",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "Gnomi TV (1080p)",
@@ -632,18 +620,6 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8",
-  "status": "ok",
-  "ok": true
- },
- {
-  "name": "Mad TV (406p)",
-  "tvgId": "MadTV.gr@SD",
-  "logo": "https://i.imgur.com/W3sGgWd.png",
-  "group": "Music",
-  "country": "",
-  "language": "",
-  "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
-  "url": "http://edge02.cdn.omxx.net/live/gr/gr/unit/mad_hd/index.m3u8",
   "status": "ok",
   "ok": true
  },
@@ -1016,18 +992,6 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://fr.crystalweb.net:1936/topchannel/topchannel/playlist.m3u8",
-  "status": "ok",
-  "ok": true
- },
- {
-  "name": "Travel Channel EMEA (720p)",
-  "tvgId": "TravelChannelEMEA.uk@SD",
-  "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Travel_Channel_-_Logo.svg/3840px-Travel_Channel_-_Logo.svg.png?utm_source=pl.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-  "group": "Travel",
-  "country": "",
-  "language": "",
-  "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
-  "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8",
   "status": "ok",
   "ok": true
  },

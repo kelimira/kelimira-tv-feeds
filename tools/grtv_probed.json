@@ -624,6 +624,18 @@
   "ok": true
  },
  {
+  "name": "ΒΕΡΓΙΝΑ1 TV",
+  "tvgId": "",
+  "logo": "https://i.imgur.com/RDXUp8g.png",
+  "group": "ΑΤΤΙΚΗ",
+  "country": "",
+  "language": "",
+  "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
+  "url": "https://verginanews.gr:8443/hls_live/smile1.m3u8",
+  "status": "ok",
+  "ok": true
+ },
+ {
   "name": "ΒΕΡΓΙΝΑ TV",
   "tvgId": "",
   "logo": "https://i.imgur.com/FovFTow.png",
@@ -697,7 +709,7 @@
  },
  {
   "name": "4E",
-  "tvgId": "4e",
+  "tvgId": "",
   "logo": "https://i.imgur.com/L5kqm86.png",
   "group": "ΚΕΝΤΡ. ΜΑΚΕΔΟΝΙΑ",
   "country": "",
@@ -793,7 +805,7 @@
  },
  {
   "name": "TOP CHANNEL",
-  "tvgId": "top",
+  "tvgId": "",
   "logo": "https://i.imgur.com/7vK8iJN.png",
   "group": "ΔΥΤ. ΜΑΚΕΔΟΝΙΑ",
   "country": "",
@@ -805,7 +817,7 @@
  },
  {
   "name": "FLASH TV",
-  "tvgId": "flashtv",
+  "tvgId": "",
   "logo": "https://i.imgur.com/toF5zyo.png",
   "group": "ΔΥΤ. ΜΑΚΕΔΟΝΙΑ",
   "country": "",
@@ -1256,8 +1268,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "dead",
+  "ok": false
  },
  {
   "name": "ΕΡΤ COSMOS (ΚΥΠΡΟΥ)",
@@ -1460,8 +1472,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://media2.streambrothers.com:19360/jrmrzudjpv/jrmrzudjpv.m3u8",
-  "status": "blocked",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "BARAZA 80S",
@@ -1748,8 +1760,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://andromedanetradio.duckdns.org/live/djset/index.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "error",
+  "ok": false
  },
  {
   "name": "MEGA NEWS",
@@ -1784,8 +1796,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews3/default/index.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "dead",
+  "ok": false
  },
  {
   "name": "EΡΤ NEWS NOHMATIKH BUP",
@@ -1916,8 +1928,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://702e2e484b144c71ba38bca0d41f37cd.msvdn.net/bpk-tv/ERTSports5/default/index.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "dead",
+  "ok": false
  },
  {
   "name": "KIDS TV",
@@ -2012,8 +2024,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/streams/Orthodoxia_Radio_TV.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "error",
+  "ok": false
  },
  {
   "name": "ΦΑΡΟΣ TV",
@@ -2156,8 +2168,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://eu1.streams.gr:8081/choicetv/index.m3u8",
-  "status": "error",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "DIPOLO TV",
@@ -2192,6 +2204,18 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://183.giatvcdn.com/ssh101/ssh101/tvioniathess/playlist.m3u8",
+  "status": "ok",
+  "ok": true
+ },
+ {
+  "name": "ELLAS WORLD",
+  "tvgId": "",
+  "logo": "https://i.imgur.com/3Gy3JyZ.png",
+  "group": "ΤΑΙΝΙΕΣ ΣΕΙΡΕΣ",
+  "country": "",
+  "language": "",
+  "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
+  "url": "https://ellastvmax.ath.cx/freetv/promo/index.m3u8",
   "status": "ok",
   "ok": true
  },
@@ -2636,8 +2660,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://s1.cystream.net/live/faros1/playlist.m3u8",
-  "status": "blocked",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "FAROS TV2 CY",
@@ -2648,8 +2672,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://s1.cystream.net/live/faros2/playlist.m3u8",
-  "status": "blocked",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "DESTINATION GREECE",
