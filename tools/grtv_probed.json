@@ -708,6 +708,18 @@
   "ok": true
  },
  {
+  "name": "TV 100 BUP",
+  "tvgId": "",
+  "logo": "https://i.imgur.com/Qx5MEbl.png",
+  "group": "ΚΕΝΤΡ. ΜΑΚΕΔΟΝΙΑ",
+  "country": "",
+  "language": "",
+  "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
+  "url": "https://gwebstream.net/hls/stream_1.m3u8",
+  "status": "ok",
+  "ok": true
+ },
+ {
   "name": "4E",
   "tvgId": "",
   "logo": "https://i.imgur.com/L5kqm86.png",
@@ -752,8 +764,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://gra1.crystalweb.net:1936/epilogestv/epilogestv/playlist.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "dead",
+  "ok": false
  },
  {
   "name": "THRAKINET",
@@ -800,8 +812,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://gra1.crystalweb.net:1936/star/star/playlist.m3u8",
-  "status": "dead",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "TOP CHANNEL",
@@ -1412,8 +1424,8 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://musichitstvlive.starwebradiogr.workers.dev/live.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "dead",
+  "ok": false
  },
  {
   "name": "BARAZA TV HD Greek Hits",
@@ -1772,6 +1784,18 @@
   "language": "",
   "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
   "url": "https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8",
+  "status": "ok",
+  "ok": true
+ },
+ {
+  "name": "MEGA NEWS BUP 3",
+  "tvgId": "",
+  "logo": "https://i.imgur.com/owoR8Xi.png",
+  "group": "HYBRID",
+  "country": "",
+  "language": "",
+  "source": "https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/android.m3u",
+  "url": "https://streamcdnb1-c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8",
   "status": "ok",
   "ok": true
  },
