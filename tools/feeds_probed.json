@@ -276,18 +276,6 @@
   "ok": true
  },
  {
-  "name": "Disney Channel EMEA (576p)",
-  "tvgId": "DisneyChannelEMEA.uk@SD",
-  "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
-  "group": "Kids",
-  "country": "",
-  "language": "",
-  "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
-  "url": "http://5.57.74.130/Disney/index.m3u8",
-  "status": "ok",
-  "ok": true
- },
- {
   "name": "EbS (1080p)",
   "tvgId": "EbS.be@SD",
   "logo": "https://i.imgur.com/DIIRPNN.png",
@@ -332,8 +320,8 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "blocked",
+  "ok": false
  },
  {
   "name": "Ellinikos FM (720p)",
@@ -488,8 +476,8 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://s1.cystream.net/live/faros2/playlist.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "blocked",
+  "ok": false
  },
  {
   "name": "Gnomi TV (1080p)",
@@ -620,8 +608,8 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8",
-  "status": "dead",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "Mega News (720p)",
@@ -656,8 +644,8 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://rtmp.streams.ovh:8081/mtv/index.m3u8",
-  "status": "dead",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "Montreal Greek TV (480p)",
@@ -824,8 +812,8 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "http://web.onair-radio.eu:1935/video/video/playlist.m3u8",
-  "status": "blocked",
-  "ok": false
+  "status": "ok",
+  "ok": true
  },
  {
   "name": "RIK 1",
@@ -888,7 +876,7 @@
   "ok": false
  },
  {
-  "name": "Sigma TV (576p) [Not 24/7]",
+  "name": "Sigma TV (480p) [Not 24/7]",
   "tvgId": "SigmaTV.cy@SD",
   "logo": "https://i.imgur.com/DXKx102.png",
   "group": "Undefined",
@@ -896,8 +884,8 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://sl2.sigmatv.com/hls/live.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "dead",
+  "ok": false
  },
  {
   "name": "Skai TV (720p)",
@@ -992,8 +980,8 @@
   "language": "",
   "source": "https://iptv-org.github.io/iptv/languages/ell.m3u",
   "url": "https://fr.crystalweb.net:1936/topchannel/topchannel/playlist.m3u8",
-  "status": "ok",
-  "ok": true
+  "status": "dead",
+  "ok": false
  },
  {
   "name": "TRT (Greece) (720p)",
